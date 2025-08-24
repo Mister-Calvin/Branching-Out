@@ -2,6 +2,9 @@ import json
 
 
 def filter_users_by_name(name):
+    """
+    Filters and prints users from users.json that match the given name (case-insensitive).
+    """
     with open("users.json", "r") as file:
         users = json.load(file)
 
@@ -12,6 +15,9 @@ def filter_users_by_name(name):
 
 
 def filter_users_by_age(age):
+    """
+    Filters and prints users from users.json that match the given age (case-insensitive).
+    """
     with open("users.json", "r") as file:
         users = json.load(file)
 
@@ -20,7 +26,11 @@ def filter_users_by_age(age):
     for user in filtered_users:
         print(user)
 
+
 def filter_users_by_email(email):
+    """
+    Filters and prints users from users.json that match the given email (case-insensitive).
+    """
     with open("users.json", "r") as file:
         users = json.load(file)
 
